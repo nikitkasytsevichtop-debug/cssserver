@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/player/by_duo/bison_hair0"
+	"$nocull" "1"
+}
