@@ -1,0 +1,28 @@
+BY DUO — asset credits
+
+HexGrid plate carrier by XoLuvv
+https://sketchfab.com/3d-models/76d390df0d544e24a1e07ea048afe069
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Reduced mesh, adjusted proportions, new materials, patches and webbing,
+fitted and weighted to two characters.
+
+Timberland shoe's scan by Valentin.Szabo
+https://sketchfab.com/3d-models/f04eab114a5a4fb694c5797f7db5dc12
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Reduced scan, mirrored for a pair, recolored black, fitted and rigged.
+The above two assets were retrieved via the Objaverse dataset.
+https://huggingface.co/datasets/allenai/objaverse
+
+MakeHuman hm08 base, macro targets and default weights (CC0)
+Data Collection AB, Joel Palmius, Jonas Hauquier, Manuel Bastioni and contributors
+https://github.com/makehumancommunity/makehuman/tree/master/makehuman/data
+Aksel Skin by Mindfront, Skins 02 CC0 pack
+https://static.makehumancommunity.org/assets/assetpacks/skins02.html
+https://creativecommons.org/publicdomain/zero/1.0/
+Modified shape, UV texture baking, new skeleton and remapped weights.
+
+Faces derived from two user-supplied photographs using generated front
+portraits and 3D projection. Third-party asset licences do not grant rights
+to the likenesses. Obtain consent before sharing personal likenesses.
